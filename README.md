@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Co-founder &amp; CSO, SuperMatics</strong><br>
+  <strong>Co-founder, SuperMatics</strong><br>
   <sub>Previously Rigetti Computing &amp; Berkeley Lab · Berkeley, California</sub>
 </p>
 
@@ -17,7 +17,7 @@
 
 I'm a generalist drawn to the intersection of machine learning, scientific computing, and the physical world: **how models learn, where they fail, and how to turn their predictions into useful decisions.**
 
-At SuperMatics, I work on accelerating superconductor R&D with quantum-mechanical simulation, machine learning, and real laboratory data.
+At SuperMatics, I build AI systems for materials research and mathematical physics: agents that draft proofs and code, with Lean and exact arithmetic checking the steps a machine can check.
 
 ## What I work on
 
@@ -39,7 +39,7 @@ At SuperMatics, I work on accelerating superconductor R&D with quantum-mechanica
     </td>
     <td width="50%" valign="top">
       <h3>Computation meets physics</h3>
-      <p>Superconducting materials, quantum hardware, and cryogenics. Computational models grounded in physical constraints.</p>
+      <p>Materials, quantum hardware and mathematical physics. Machine-checked proofs and computational models grounded in physical constraints.</p>
     </td>
   </tr>
 </table>
