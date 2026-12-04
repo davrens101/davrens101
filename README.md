@@ -3,7 +3,7 @@
 Physicist and engineer working on AI for materials science: data, evals and the checks that show when a model's answer can be trusted. Berkeley, California. [LinkedIn](https://www.linkedin.com/in/davisrens/)
 
 ## Background
-- Co-founded SuperMatics and was its Chief Scientific Officer from February to November 2026, when Hyunsung T&C acquired the company. Built ML models for materials properties, verifiable evals and RL environments for scientific AI agents, and a research pipeline where AI-written code, proofs and drafts had to pass executable checks and Lean 4.
+- Co-founded SuperMatics and was its Chief Scientific Officer from February 2026 until it was acquired in November 2026. Built ML models for materials properties, verifiable evals and RL environments for scientific AI agents, and a research pipeline where AI-written code, proofs and drafts had to pass executable checks and Lean 4.
 - Rigetti Computing, intern to Senior Quantum Engineer (2024 to 2026): dilution-refrigerator cooldowns, wiring and installs, e-beam and ALD thin-film deposition, and thermal models built on live telemetry, from room temperature down to 10 mK.
 - UC Berkeley, B.S. Chemistry and B.A. Physics (2024). Earlier research at Berkeley Lab (carbon nanotube device modeling) and in Peidong Yang's group (nanoparticle synthesis).
 
