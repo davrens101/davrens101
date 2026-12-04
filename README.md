@@ -1,29 +1,24 @@
 # Davis Rens
 
-Physicist and engineer working on AI for materials science: data, evals and the checks that show when a model's answer can be trusted. Berkeley, California. [LinkedIn](https://www.linkedin.com/in/davisrens/)
+I'm a physicist and engineer in Berkeley working on materials ML and scientific software you can check for yourself. [Website](https://davrens101.github.io) · [LinkedIn](https://www.linkedin.com/in/davisrens/)
 
-## Background
-- Co-founded SuperMatics and was its Chief Scientific Officer from February 2026 until it was acquired in November 2026. Built ML models for materials properties, verifiable evals and RL environments for scientific AI agents, and a research pipeline where AI-written code, proofs and drafts had to pass executable checks and Lean 4.
-- Rigetti Computing, intern to Senior Quantum Engineer (2024 to 2026): dilution-refrigerator cooldowns, wiring and installs, e-beam and ALD thin-film deposition, and thermal models built on live telemetry, from room temperature down to 10 mK.
-- UC Berkeley, B.S. Chemistry and B.A. Physics (2024). Earlier research at Berkeley Lab (carbon nanotube device modeling) and in Peidong Yang's group (nanoparticle synthesis).
+## Start here
 
-## Materials ML contributions
+- [Phonon-pairing ceiling map](https://github.com/davrens101/phonon-pairing-ceiling-map): the guide to 30+ related repositories. It separates upper bounds for Eliashberg models from bounds on electronic pair correlations in the Holstein lattice and shows where the low-frequency question is still open.
+- [Sharp Eliashberg critical-temperature bounds](https://github.com/davrens101/eliashberg-tc-bounds): code and certificates for the [preprint](https://arxiv.org/abs/2611.20496) on comparison and sharp temperature bounds in the Eliashberg model.
+- [Eliashberg uniqueness](https://github.com/davrens101/eliashberg-uniqueness): replay supplement for global uniqueness in multiband and anisotropic Eliashberg models without Coulomb repulsion.
+- [Migdal-Eliashberg onset ceilings](https://github.com/davrens101/migdal-eliashberg-pairing-onset-ceilings): upper bounds for linear pairing onset on specified normal branches, with a one-command replay of the finite certificates.
+- **Materials ML in practice:** [MACE #1798](https://github.com/ACEsuit/mace/pull/1798) fixes missing learned terms in per-atom energies; [CHGNet #255](https://github.com/CederGroupHub/chgnet/pull/255) fixes missing-label batches and energy metric weighting. Both are merged upstream.
 
-Selected upstream contributions:
+The research links above each point to a preprint, sole author. They are mathematical results, not measurements. Where used, Lean covers the finite core only. AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
 
-- [CHGNet #255](https://github.com/CederGroupHub/chgnet/pull/255): Missing-label batches produced NaN losses and biased energy metrics; the fix handles empty targets and counts valid energy labels.
-- [MACE #1798](https://github.com/ACEsuit/mace/pull/1798): Per-atom energies omitted learned interactions; the fix includes each learned contribution in the node-energy decomposition.
-- [orb-models #181](https://github.com/orbital-materials/orb-models/pull/181): Zero-volume cells produced NaN stress gradients; the fix uses a safe denominator while preserving zero stress.
-- [fairchem #2272](https://github.com/facebookresearch/fairchem/pull/2272): Hessian inference and training lost needed autograd graphs; the fix retains them when higher-order derivatives are requested.
+<details>
+<summary>More papers and merged contributions</summary>
 
-## Theory
-Sole-author preprints on Eliashberg and Holstein superconductivity. These are mathematical results with computer-assisted certificates, not experimental measurements.
-- [Sharp bounds on the Eliashberg critical temperature](https://arxiv.org/abs/2611.20496) (arXiv:2611.20496), with [code and certificates](https://github.com/davrens101/eliashberg-tc-bounds)
-- [Hidden convexity of the Eliashberg condensation energy](https://arxiv.org/abs/2611.21773) (arXiv:2611.21773)
-- [Bare oscillator cutoffs, clustering and thermodynamic limits in the Holstein model](https://arxiv.org/abs/2612.03342) (arXiv:2612.03342)
+- [Hidden convexity of the Eliashberg condensation energy](https://arxiv.org/abs/2611.21773) (preprint, sole author).
+- [Bare oscillator cutoffs, clustering and thermodynamic limits in the Holstein model](https://arxiv.org/abs/2612.03342) (preprint, sole author).
 
-## Merged open-source pull requests
-65 pull requests merged across 40 open-source projects, mostly bug fixes in ML and scientific software. A selection:
+Selected merged contributions to materials ML and scientific software:
 
 <!--CONTRIBUTIONS:START-->
 | Project | Pull request | Status |
@@ -42,4 +37,6 @@ Sole-author preprints on Eliashberg and Holstein superconductivity. These are ma
 | [**Mitiq**](https://github.com/unitaryfoundation/mitiq)<br><sub>Quantum computing</sub> | [Fix empty observable expectation in executor](https://github.com/unitaryfoundation/mitiq/pull/3180) | **Merged** |
 <!--CONTRIBUTIONS:END-->
 
-Some of this work was AI-assisted: AI tools helped with research, implementation, tests and drafting. Limits of AI assistance and verification are disclosed in the individual pull requests, and independent human review is not implied.
+These pull requests disclose AI assistance and its limits individually.
+
+</details>
