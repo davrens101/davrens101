@@ -1,24 +1,52 @@
 [
   {
+    "repo": "CederGroupHub/chgnet",
+    "label": "CHGNet",
+    "area": "Interatomic potentials",
+    "number": 255,
+    "summary": "Fix empty missing-label losses and valid-energy MAE weighting"
+  },
+  {
+    "repo": "ACEsuit/mace",
+    "label": "MACE",
+    "area": "Interatomic potentials",
+    "number": 1798,
+    "summary": "Fix learned-interaction omission in EnergyDipolesMACE node energies"
+  },
+  {
+    "repo": "facebookresearch/fairchem",
+    "label": "fairchem",
+    "area": "Interatomic potentials",
+    "number": 2272,
+    "summary": "Preserve autograd graphs for UMA Hessian inference and training"
+  },
+  {
     "repo": "orbital-materials/orb-models",
     "label": "Orb Models",
-    "area": "Physical systems",
+    "area": "Interatomic potentials",
     "number": 181,
     "summary": "Avoid NaN stress gradients for zero-volume molecular cells"
   },
   {
-    "repo": "lucidrains/vector-quantize-pytorch",
-    "label": "Vector Quantize PyTorch",
-    "area": "Machine learning",
-    "number": 278,
-    "summary": "Project decoded VQ codes along the feature axis for channel-first layouts"
+    "repo": "dkriegner/xrayutilities",
+    "label": "xrayutilities",
+    "area": "X-ray scattering",
+    "number": 254,
+    "summary": "Preserve ionic scattering factors in mixed-valence crystals"
   },
   {
-    "repo": "lucidrains/titans-pytorch",
-    "label": "Titans PyTorch",
+    "repo": "mlfoundations/open_clip",
+    "label": "OpenCLIP",
     "area": "Machine learning",
-    "number": 68,
-    "summary": "Preserve neural-memory retrieval across partial chunk continuations"
+    "number": 1246,
+    "summary": "Don't treat scalar mean/std of 0 as unset in image_transform"
+  },
+  {
+    "repo": "huggingface/sentence-transformers",
+    "label": "Sentence Transformers",
+    "area": "Machine learning",
+    "number": 4334,
+    "summary": "Ensure non-negative distances and zero diagonal in cosine_distance"
   },
   {
     "repo": "GFNOrg/torchgfn",
@@ -28,59 +56,31 @@
     "summary": "Fix backward probabilities and gradients for resumed trajectories"
   },
   {
-    "repo": "scikit-rf/scikit-rf",
-    "label": "scikit-rf",
-    "area": "Scientific computing",
-    "number": 1470,
-    "summary": "Respect scattering-wave definitions in physical two-port conversions"
+    "repo": "emdgroup/baybe",
+    "label": "BayBE",
+    "area": "Experimental design",
+    "number": 956,
+    "summary": "Fix desirability posterior offsets for minimized targets"
   },
   {
-    "repo": "sgl-project/sglang",
-    "label": "SGLang",
-    "area": "LLM serving",
-    "number": 49107,
-    "summary": "Correct streaming of multiple DeepSeek V3.1 tool calls"
+    "repo": "amazon-braket/amazon-braket-sdk-python",
+    "label": "Amazon Braket SDK",
+    "area": "Quantum computing",
+    "number": 1376,
+    "summary": "Match controlled PhaseShift with CPhaseShift in noise models"
   },
   {
-    "repo": "pyg-team/pytorch_geometric",
-    "label": "PyTorch Geometric",
-    "area": "Graph learning",
-    "number": 10886,
-    "summary": "Prevent undirected negative sampling from returning edges already present in the graph"
+    "repo": "qiboteam/qibo",
+    "label": "Qibo",
+    "area": "Quantum computing",
+    "number": 2096,
+    "summary": "Fix dagger implementation for the DEUTSCH gate"
   },
   {
-    "repo": "dmlc/xgboost",
-    "label": "XGBoost",
-    "area": "Machine learning",
-    "number": 12831,
-    "summary": "Reset early-stopping state between training runs when a callback is reused"
-  },
-  {
-    "repo": "pytorch/rl",
-    "label": "PyTorch · TorchRL",
-    "area": "Reinforcement learning",
-    "number": 4665,
-    "summary": "Restore CISPO policy gradients for clipped tokens to match the learning objective"
-  },
-  {
-    "repo": "pytorch/vision",
-    "label": "PyTorch · torchvision",
-    "area": "Computer vision",
-    "number": 9749,
-    "summary": "Make right-angle tensor rotations exact and fix expanded image dimensions"
-  },
-  {
-    "repo": "openai/whisper",
-    "label": "OpenAI · Whisper",
-    "area": "Speech recognition",
-    "number": 2903,
-    "summary": "Accept NumPy scalar temperatures without crashing speech transcription"
-  },
-  {
-    "repo": "Comfy-Org/ComfyUI",
-    "label": "ComfyUI",
-    "area": "Generative media",
-    "number": 17665,
-    "summary": "Prevent NaN noise schedules in single-step KL-optimal sampling"
+    "repo": "unitaryfoundation/mitiq",
+    "label": "Mitiq",
+    "area": "Quantum computing",
+    "number": 3180,
+    "summary": "Fix empty observable expectation in executor"
   }
 ]
