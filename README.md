@@ -1,75 +1,36 @@
-<h1 align="center">Davis Rens</h1>
+# Davis Rens
 
-<p align="center">
-  <strong>Machine learning · Scientific computing · Physical systems</strong>
-</p>
+Physicist and engineer working on AI for materials science: data, evals and the checks that show when a model's answer can be trusted. Berkeley, California. [LinkedIn](https://www.linkedin.com/in/davisrens/)
 
-<p align="center">
-  <strong>Co-founder, SuperMatics</strong><br>
-  <sub>Previously Rigetti Computing &amp; Berkeley Lab · Berkeley, California</sub>
-</p>
+## Background
+- Co-founded SuperMatics and was its Chief Scientific Officer from February to November 2026, when Hyunsung T&C acquired the company. Built ML models for materials properties, verifiable evals and RL environments for scientific AI agents, and a research pipeline where AI-written code, proofs and drafts had to pass executable checks and Lean 4.
+- Rigetti Computing, intern to Senior Quantum Engineer (2024 to 2026): dilution-refrigerator cooldowns, wiring and installs, e-beam and ALD thin-film deposition, and thermal models built on live telemetry, from room temperature down to 10 mK.
+- UC Berkeley, B.S. Chemistry and B.A. Physics (2024). Earlier research at Berkeley Lab (carbon nanotube device modeling) and in Peidong Yang's group (nanoparticle synthesis).
 
-<p align="center">
-  <a href="https://supermatics.io/">SuperMatics ↗</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/davisrens/">LinkedIn ↗</a> &nbsp;·&nbsp;
-  <a href="#selected-pull-requests">Selected work ↓</a>
-</p>
+## Theory
+Sole-author preprints on Eliashberg and Holstein superconductivity. These are mathematical results with computer-assisted certificates, not experimental measurements.
+- [Sharp bounds on the Eliashberg critical temperature](https://arxiv.org/abs/2611.20496) (arXiv:2611.20496), with [code and certificates](https://github.com/davrens101/eliashberg-tc-bounds)
+- [Hidden convexity of the Eliashberg condensation energy](https://arxiv.org/abs/2611.21773) (arXiv:2611.21773)
+- [Bare oscillator cutoffs, clustering and thermodynamic limits in the Holstein model](https://arxiv.org/abs/2612.03342) (arXiv:2612.03342)
 
-I'm a generalist drawn to the intersection of machine learning, scientific computing, and the physical world: **how models learn, where they fail, and how to turn their predictions into useful decisions.**
-
-At SuperMatics, I build AI systems for materials research and mathematical physics: agents that draft proofs and code, with Lean and exact arithmetic checking the steps a machine can check.
-
-## What I work on
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Learning &amp; generative models</h3>
-      <p>Optimization, representations, and the numerical details that make training and inference behave as intended.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Reliable AI systems</h3>
-      <p>LLM serving, tool use, and evaluation. Correctness across streaming, batching, and persistent state.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>AI for discovery</h3>
-      <p>Simulation, uncertainty, and experimental data to decide what to measure, test, or build next.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Computation meets physics</h3>
-      <p>Materials, quantum hardware and mathematical physics. Machine-checked proofs and computational models grounded in physical constraints.</p>
-    </td>
-  </tr>
-</table>
-
-## Selected pull requests
-
-Merged contributions and open proposals across **AI/ML, generative media, and scientific computing**. Status is refreshed daily from GitHub; open does not imply accepted.
+## Merged open-source pull requests
+65 pull requests merged across 40 open-source projects, mostly bug fixes in ML and scientific software. A selection:
 
 <!--CONTRIBUTIONS:START-->
 | Project | Pull request | Status |
 | --- | --- | --- |
-| [**Orb Models**](https://github.com/orbital-materials/orb-models)<br><sub>Physical systems</sub> | [Avoid NaN stress gradients for zero-volume molecular cells](https://github.com/orbital-materials/orb-models/pull/181) | **Merged** |
-| [**Vector Quantize PyTorch**](https://github.com/lucidrains/vector-quantize-pytorch)<br><sub>Machine learning</sub> | [Project decoded VQ codes along the feature axis for channel-first layouts](https://github.com/lucidrains/vector-quantize-pytorch/pull/278) | **Merged** |
-| [**Titans PyTorch**](https://github.com/lucidrains/titans-pytorch)<br><sub>Machine learning</sub> | [Preserve neural-memory retrieval across partial chunk continuations](https://github.com/lucidrains/titans-pytorch/pull/68) | **Merged** |
+| [**CHGNet**](https://github.com/CederGroupHub/chgnet)<br><sub>Interatomic potentials</sub> | [Fix empty missing-label losses and valid-energy MAE weighting](https://github.com/CederGroupHub/chgnet/pull/255) | **Merged** |
+| [**MACE**](https://github.com/ACEsuit/mace)<br><sub>Interatomic potentials</sub> | [Fix learned-interaction omission in EnergyDipolesMACE node energies](https://github.com/ACEsuit/mace/pull/1798) | **Merged** |
+| [**fairchem**](https://github.com/facebookresearch/fairchem)<br><sub>Interatomic potentials</sub> | [Preserve autograd graphs for UMA Hessian inference and training](https://github.com/facebookresearch/fairchem/pull/2272) | **Merged** |
+| [**Orb Models**](https://github.com/orbital-materials/orb-models)<br><sub>Interatomic potentials</sub> | [Avoid NaN stress gradients for zero-volume molecular cells](https://github.com/orbital-materials/orb-models/pull/181) | **Merged** |
+| [**xrayutilities**](https://github.com/dkriegner/xrayutilities)<br><sub>X-ray scattering</sub> | [Preserve ionic scattering factors in mixed-valence crystals](https://github.com/dkriegner/xrayutilities/pull/254) | **Merged** |
+| [**OpenCLIP**](https://github.com/mlfoundations/open_clip)<br><sub>Machine learning</sub> | [Don't treat scalar mean/std of 0 as unset in image_transform](https://github.com/mlfoundations/open_clip/pull/1246) | **Merged** |
+| [**Sentence Transformers**](https://github.com/huggingface/sentence-transformers)<br><sub>Machine learning</sub> | [Ensure non-negative distances and zero diagonal in cosine_distance](https://github.com/huggingface/sentence-transformers/pull/4334) | **Merged** |
 | [**TorchGFN**](https://github.com/GFNOrg/torchgfn)<br><sub>Machine learning</sub> | [Fix backward probabilities and gradients for resumed trajectories](https://github.com/GFNOrg/torchgfn/pull/535) | **Merged** |
-| [**scikit-rf**](https://github.com/scikit-rf/scikit-rf)<br><sub>Scientific computing</sub> | [Respect scattering-wave definitions in physical two-port conversions](https://github.com/scikit-rf/scikit-rf/pull/1470) | **Merged** |
-| [**SGLang**](https://github.com/sgl-project/sglang)<br><sub>LLM serving</sub> | [Correct streaming of multiple DeepSeek V3.1 tool calls](https://github.com/sgl-project/sglang/pull/49107) | **Open** |
-| [**PyTorch Geometric**](https://github.com/pyg-team/pytorch_geometric)<br><sub>Graph learning</sub> | [Prevent undirected negative sampling from returning edges already present in the graph](https://github.com/pyg-team/pytorch_geometric/pull/10886) | **Open** |
-| [**PyTorch · TorchRL**](https://github.com/pytorch/rl)<br><sub>Reinforcement learning</sub> | [Restore CISPO policy gradients for clipped tokens to match the learning objective](https://github.com/pytorch/rl/pull/4665) | **Open** |
-| [**PyTorch · torchvision**](https://github.com/pytorch/vision)<br><sub>Computer vision</sub> | [Make right-angle tensor rotations exact and fix expanded image dimensions](https://github.com/pytorch/vision/pull/9749) | **Open** |
-| [**OpenAI · Whisper**](https://github.com/openai/whisper)<br><sub>Speech recognition</sub> | [Accept NumPy scalar temperatures without crashing speech transcription](https://github.com/openai/whisper/pull/2903) | **Open** |
-| [**ComfyUI**](https://github.com/Comfy-Org/ComfyUI)<br><sub>Generative media</sub> | [Prevent NaN noise schedules in single-step KL-optimal sampling](https://github.com/Comfy-Org/ComfyUI/pull/17665) | **Open** |
+| [**BayBE**](https://github.com/emdgroup/baybe)<br><sub>Experimental design</sub> | [Fix desirability posterior offsets for minimized targets](https://github.com/emdgroup/baybe/pull/956) | **Merged** |
+| [**Amazon Braket SDK**](https://github.com/amazon-braket/amazon-braket-sdk-python)<br><sub>Quantum computing</sub> | [Match controlled PhaseShift with CPhaseShift in noise models](https://github.com/amazon-braket/amazon-braket-sdk-python/pull/1376) | **Merged** |
+| [**Qibo**](https://github.com/qiboteam/qibo)<br><sub>Quantum computing</sub> | [Fix dagger implementation for the DEUTSCH gate](https://github.com/qiboteam/qibo/pull/2096) | **Merged** |
+| [**Mitiq**](https://github.com/unitaryfoundation/mitiq)<br><sub>Quantum computing</sub> | [Fix empty observable expectation in executor](https://github.com/unitaryfoundation/mitiq/pull/3180) | **Merged** |
 <!--CONTRIBUTIONS:END-->
 
-<details>
-<summary><strong>How I contribute · engineering approach &amp; AI disclosure</strong></summary>
-
-1. Pick issues a maintainer has signaled are ready to accept, and check nobody else is on them.
-2. Reproduce first: add a test that fails without the fix, then make the smallest change that passes it.
-3. Show before-and-after evidence, run the project's own checks, and report honestly which ones fail and why.
-4. AI coding tools assist with research, implementation, tests, and drafting. AI assistance and verification limits are disclosed in individual pull requests; human review is not implied.
-
-</details>
+Some of this work was AI-assisted: AI tools helped with research, implementation, tests and drafting. Limits of AI assistance and verification are disclosed in the individual pull requests, and independent human review is not implied.
