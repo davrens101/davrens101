@@ -7,6 +7,15 @@ Physicist and engineer working on AI for materials science: data, evals and the 
 - Rigetti Computing, intern to Senior Quantum Engineer (2024 to 2026): dilution-refrigerator cooldowns, wiring and installs, e-beam and ALD thin-film deposition, and thermal models built on live telemetry, from room temperature down to 10 mK.
 - UC Berkeley, B.S. Chemistry and B.A. Physics (2024). Earlier research at Berkeley Lab (carbon nanotube device modeling) and in Peidong Yang's group (nanoparticle synthesis).
 
+## Materials ML contributions
+
+Selected upstream contributions:
+
+- [CHGNet #255](https://github.com/CederGroupHub/chgnet/pull/255): Missing-label batches produced NaN losses and biased energy metrics; the fix handles empty targets and counts valid energy labels.
+- [MACE #1798](https://github.com/ACEsuit/mace/pull/1798): Per-atom energies omitted learned interactions; the fix includes each learned contribution in the node-energy decomposition.
+- [orb-models #181](https://github.com/orbital-materials/orb-models/pull/181): Zero-volume cells produced NaN stress gradients; the fix uses a safe denominator while preserving zero stress.
+- [fairchem #2272](https://github.com/facebookresearch/fairchem/pull/2272): Hessian inference and training lost needed autograd graphs; the fix retains them when higher-order derivatives are requested.
+
 ## Theory
 Sole-author preprints on Eliashberg and Holstein superconductivity. These are mathematical results with computer-assisted certificates, not experimental measurements.
 - [Sharp bounds on the Eliashberg critical temperature](https://arxiv.org/abs/2611.20496) (arXiv:2611.20496), with [code and certificates](https://github.com/davrens101/eliashberg-tc-bounds)
