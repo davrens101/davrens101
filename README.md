@@ -2,7 +2,7 @@
 
 I'm a physicist and engineer in Berkeley working across AI, quantum computing, semiconductors and energy. I build models, scientific software and hardware, and I like work you can check for yourself. [Website](https://davrens101.github.io) · [LinkedIn](https://www.linkedin.com/in/davisrens/)
 
-I co-founded SuperMatics, one of 11 startups in Plug and Play's Semiconductor Accelerator, and it was acquired nine months after we started. Before that I went from intern to Senior Quantum Engineer at Rigetti Computing in two years. Now I'm a co-founder of Verulam, building autonomy software for the scientific instruments labs already own, starting with the scanning electron microscope. It's pre-launch and hasn't yet run a physical microscope.
+I co-founded SuperMatics, one of 11 startups in Plug and Play's Semiconductor Accelerator, and it was acquired nine months after we started. Before that I went from intern to Senior Quantum Engineer at Rigetti Computing in two years.
 
 In November 2026 I posted 40 sole-author preprints and reports on the mathematics of superconductivity. I've also had more than 60 fixes merged into over 40 open-source projects, from Meta's fairchem and Hugging Face's Sentence Transformers to Amazon Braket, RDKit, OpenMC and Proxima Fusion's ConStellaration.
 
