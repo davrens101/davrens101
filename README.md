@@ -1,6 +1,10 @@
 # Davis Rens
 
-I'm a physicist and engineer in Berkeley working on materials ML and scientific software you can check for yourself. [Website](https://davrens101.github.io) · [LinkedIn](https://www.linkedin.com/in/davisrens/)
+I'm a physicist and engineer in Berkeley working across AI, quantum computing, semiconductors and energy. I build models, scientific software and hardware, and I like work you can check for yourself. [Website](https://davrens101.github.io) · [LinkedIn](https://www.linkedin.com/in/davisrens/)
+
+I co-founded SuperMatics, one of 11 startups in Plug and Play's Semiconductor Accelerator, and it was acquired nine months after we started. Before that I went from intern to Senior Quantum Engineer at Rigetti Computing in two years. Now I'm a co-founder of Verulam, building autonomy software for the scientific instruments labs already own, starting with the scanning electron microscope. It's pre-launch and hasn't yet run a physical microscope.
+
+In November 2026 I posted 40 sole-author preprints and reports on the mathematics of superconductivity. I've also had more than 60 fixes merged into over 40 open-source projects, from Meta's fairchem and Hugging Face's Sentence Transformers to Amazon Braket, RDKit, OpenMC and Proxima Fusion's ConStellaration.
 
 ## Start here
 
@@ -8,7 +12,8 @@ I'm a physicist and engineer in Berkeley working on materials ML and scientific 
 - [Sharp Eliashberg critical-temperature bounds](https://github.com/davrens101/eliashberg-tc-bounds): code and certificates for the [preprint](https://arxiv.org/abs/2611.20496) on comparison and sharp temperature bounds in the Eliashberg model.
 - [Eliashberg uniqueness](https://github.com/davrens101/eliashberg-uniqueness): replay supplement for global uniqueness in multiband and anisotropic Eliashberg models without Coulomb repulsion.
 - [Migdal-Eliashberg onset ceilings](https://github.com/davrens101/migdal-eliashberg-pairing-onset-ceilings): upper bounds for linear pairing onset on specified normal branches, with a one-command replay of the finite certificates.
-- **Materials ML in practice:** [MACE #1798](https://github.com/ACEsuit/mace/pull/1798) fixes missing learned terms in per-atom energies; [CHGNet #255](https://github.com/CederGroupHub/chgnet/pull/255) fixes missing-label batches and energy metric weighting. Both are merged upstream.
+- **Open source in practice:** [MACE #1798](https://github.com/ACEsuit/mace/pull/1798) fixes missing learned terms in per-atom energies; [SQDMetal #94](https://github.com/sqdlab/SQDMetal/pull/94) corrects the transmon energy ratio used in qubit design. Both are merged upstream.
+- **Beyond materials:** [ConStellaration #140](https://github.com/proximafusion/constellaration/pull/140) fixes how rotational transform is used in stellarator optimization runners, and [scikit-rf #1470](https://github.com/scikit-rf/scikit-rf/pull/1470) fixes two-port conversions for microwave engineering. Both are merged upstream.
 
 The research links above each point to a preprint, sole author. They are mathematical results, not measurements. Where used, Lean covers the finite core only. AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
 
@@ -18,7 +23,7 @@ The research links above each point to a preprint, sole author. They are mathema
 - [Hidden convexity of the Eliashberg condensation energy](https://arxiv.org/abs/2611.21773) (preprint, sole author).
 - [Bare oscillator cutoffs, clustering and thermodynamic limits in the Holstein model](https://arxiv.org/abs/2612.03342) (preprint, sole author).
 
-Selected merged contributions to materials ML and scientific software:
+Selected merged contributions across machine learning, quantum computing, fusion and materials software:
 
 <!--CONTRIBUTIONS:START-->
 | Project | Pull request | Status |
@@ -35,6 +40,13 @@ Selected merged contributions to materials ML and scientific software:
 | [**Amazon Braket SDK**](https://github.com/amazon-braket/amazon-braket-sdk-python)<br><sub>Quantum computing</sub> | [Match controlled PhaseShift with CPhaseShift in noise models](https://github.com/amazon-braket/amazon-braket-sdk-python/pull/1376) | **Merged** |
 | [**Qibo**](https://github.com/qiboteam/qibo)<br><sub>Quantum computing</sub> | [Fix dagger implementation for the DEUTSCH gate](https://github.com/qiboteam/qibo/pull/2096) | **Merged** |
 | [**Mitiq**](https://github.com/unitaryfoundation/mitiq)<br><sub>Quantum computing</sub> | [Fix empty observable expectation in executor](https://github.com/unitaryfoundation/mitiq/pull/3180) | **Merged** |
+| [**qujax**](https://github.com/Quantinuum/qujax)<br><sub>Quantum computing</sub> | [Handle None parameter indices before JAX array conversion](https://github.com/Quantinuum/qujax/pull/140) | **Merged** |
+| [**SQDMetal**](https://github.com/sqdlab/SQDMetal)<br><sub>Superconducting qubit design</sub> | [Correct the transmon Josephson-to-charging energy ratio](https://github.com/sqdlab/SQDMetal/pull/94) | **Merged** |
+| [**scikit-rf**](https://github.com/scikit-rf/scikit-rf)<br><sub>RF and microwave engineering</sub> | [Respect scattering-wave definitions in physical two-port conversions](https://github.com/scikit-rf/scikit-rf/pull/1470) | **Merged** |
+| [**RDKit**](https://github.com/rdkit/rdkit)<br><sub>Cheminformatics</sub> | [Fix H-bond acceptor definitions for N atoms in BaseFeatures.fdef](https://github.com/rdkit/rdkit/pull/9783) | **Merged** |
+| [**OpenMC**](https://github.com/openmc-dev/openmc)<br><sub>Nuclear and fusion simulation</sub> | [Fix default origin handling in SphericalIndependent.from_xml_element](https://github.com/openmc-dev/openmc/pull/4219) | **Merged** |
+| [**DESC**](https://github.com/PlasmaControl/DESC)<br><sub>Fusion stellarator design</sub> | [Preserve caller parameter dictionaries during coil evaluation](https://github.com/PlasmaControl/DESC/pull/2400) | **Merged** |
+| [**ConStellaration**](https://github.com/proximafusion/constellaration)<br><sub>Fusion stellarator optimization</sub> | [Use rotational-transform magnitude consistently in optimization runners](https://github.com/proximafusion/constellaration/pull/140) | **Merged** |
 <!--CONTRIBUTIONS:END-->
 
 These pull requests disclose AI assistance and its limits individually.

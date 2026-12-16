@@ -82,5 +82,54 @@
     "area": "Quantum computing",
     "number": 3180,
     "summary": "Fix empty observable expectation in executor"
+  },
+  {
+    "repo": "Quantinuum/qujax",
+    "label": "qujax",
+    "area": "Quantum computing",
+    "number": 140,
+    "summary": "Handle None parameter indices before JAX array conversion"
+  },
+  {
+    "repo": "sqdlab/SQDMetal",
+    "label": "SQDMetal",
+    "area": "Superconducting qubit design",
+    "number": 94,
+    "summary": "Correct the transmon Josephson-to-charging energy ratio"
+  },
+  {
+    "repo": "scikit-rf/scikit-rf",
+    "label": "scikit-rf",
+    "area": "RF and microwave engineering",
+    "number": 1470,
+    "summary": "Respect scattering-wave definitions in physical two-port conversions"
+  },
+  {
+    "repo": "rdkit/rdkit",
+    "label": "RDKit",
+    "area": "Cheminformatics",
+    "number": 9783,
+    "summary": "Fix H-bond acceptor definitions for N atoms in BaseFeatures.fdef"
+  },
+  {
+    "repo": "openmc-dev/openmc",
+    "label": "OpenMC",
+    "area": "Nuclear and fusion simulation",
+    "number": 4219,
+    "summary": "Fix default origin handling in SphericalIndependent.from_xml_element"
+  },
+  {
+    "repo": "PlasmaControl/DESC",
+    "label": "DESC",
+    "area": "Fusion stellarator design",
+    "number": 2400,
+    "summary": "Preserve caller parameter dictionaries during coil evaluation"
+  },
+  {
+    "repo": "proximafusion/constellaration",
+    "label": "ConStellaration",
+    "area": "Fusion stellarator optimization",
+    "number": 140,
+    "summary": "Use rotational-transform magnitude consistently in optimization runners"
   }
 ]
