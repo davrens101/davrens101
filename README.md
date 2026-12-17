@@ -1,10 +1,10 @@
 # Davis Rens
 
-I'm a physicist and engineer in Berkeley working across AI, quantum computing, semiconductors and energy. I build models, scientific software and hardware, and I like work you can check for yourself. [Website](https://davrens101.github.io) · [LinkedIn](https://www.linkedin.com/in/davisrens/)
+I'm a physicist and engineer in Berkeley working across AI, quantum computing, semiconductors, cryogenics and energy. I build models, scientific software and hardware, and I like work you can check for yourself. [Website](https://davrens101.github.io) · [LinkedIn](https://www.linkedin.com/in/davisrens/)
 
-I co-founded SuperMatics, one of 11 startups in Plug and Play's Semiconductor Accelerator, and it was acquired nine months after we started. Before that I went from intern to Senior Quantum Engineer at Rigetti Computing in two years.
+I co-founded SuperMatics, one of 11 startups in Plug and Play's Semiconductor Accelerator, and it was acquired nine months after we started. I led a cryogenic modeling contract for the National High Magnetic Field Laboratory, and the company signed an R&D statement of work with a leading AI-chip manufacturer. Before that I went from intern to Senior Quantum Engineer at Rigetti Computing in two years, and I finished a B.S. in Chemistry and a B.A. in Physics at Berkeley in three years with a 4.0.
 
-In November 2026 I posted 40 sole-author preprints and reports on the mathematics of superconductivity. I've also had more than 60 fixes merged into over 40 open-source projects, from Meta's fairchem and Hugging Face's Sentence Transformers to Amazon Braket, RDKit, OpenMC and Proxima Fusion's ConStellaration.
+In November 2026 I posted 40 sole-author preprints and reports on the mathematics of superconductivity, AI-assisted under my review and not peer reviewed. I've also had fixes merged into open-source projects including Meta's fairchem, Hugging Face's Sentence Transformers, Amazon Braket, RDKit, OpenMC and Proxima Fusion's ConStellaration.
 
 ## Start here
 
